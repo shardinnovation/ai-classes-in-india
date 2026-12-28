@@ -1,1 +1,0 @@
-# ai-classes-in-india
